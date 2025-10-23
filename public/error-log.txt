@@ -1,0 +1,2 @@
+Simulated build failure: missing script "build"
+Suggestion: Add a "build" script in package.json
